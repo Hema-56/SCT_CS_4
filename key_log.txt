@@ -1,0 +1,1 @@
+ [Key.cmd]  [Key.shift] Shello [Key.space] how [Key.space] are [Key.space] you [Key.space] doin [Key.shift_r] ? [Key.enter]  [Key.esc] 
